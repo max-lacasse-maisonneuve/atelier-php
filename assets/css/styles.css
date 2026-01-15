@@ -1,0 +1,34 @@
+body {
+    background-color: lightblue;
+}
+
+h1 {
+    color: tomato;
+}
+
+table {
+    border: 2px solid red;
+}
+
+thead {
+    background-color: teal;
+    color: white;
+}
+
+tbody {
+    color: teal;
+    font-weight: bold;
+}
+
+td {
+    padding: 2rem;
+    border: 1px dashed darkgreen;
+}
+
+.rouge {
+    color: tomato;
+}
+
+.bleu {
+    color: cornflowerblue;
+}
